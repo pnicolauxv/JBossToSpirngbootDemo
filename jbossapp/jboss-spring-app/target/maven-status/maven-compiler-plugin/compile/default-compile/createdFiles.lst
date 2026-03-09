@@ -1,0 +1,4 @@
+com\demo\service\GreetingService.class
+com\demo\config\WebConfig.class
+com\demo\controller\GreetingController.class
+com\demo\config\WebAppInitializer.class
